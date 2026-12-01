@@ -1,5 +1,23 @@
 # @open-slide/core
 
+## 2.7.0
+
+### Minor Changes
+
+- [#682](https://github.com/open-slide/open-slide/pull/682) [`04e0433`](https://github.com/open-slide/open-slide/commit/04e0433915d47d7f5809454640959294b9fbe27f) Thanks [@1weiho](https://github.com/1weiho)! - Build slides by hand in the editor: insert text, shapes and images, copy, paste and duplicate elements, add pages, and style opacity, corners, borders and shadows.
+
+- [#682](https://github.com/open-slide/open-slide/pull/682) [`04e0433`](https://github.com/open-slide/open-slide/commit/04e0433915d47d7f5809454640959294b9fbe27f) Thanks [@1weiho](https://github.com/1weiho)! - Rework the Format panel into one property list: scrub, step or type arithmetic in number fields, lock proportions, set colour opacity, and add or remove fill, border and shadow.
+
+- [#685](https://github.com/open-slide/open-slide/pull/685) [`48426d2`](https://github.com/open-slide/open-slide/commit/48426d26929f5537c4b8637282145fa11aad8c06) Thanks [@ivanovishado](https://github.com/ivanovishado)! - Add a Pause / Resume button to the presenter view that freezes the elapsed timer.
+
+### Patch Changes
+
+- [#677](https://github.com/open-slide/open-slide/pull/677) [`374f1db`](https://github.com/open-slide/open-slide/commit/374f1dbf9325ae8db9cb501df6119f0ff21783cd) Thanks [@1weiho](https://github.com/1weiho)! - Redesign the reasoning slider as a tactile capsule with a springy knob and rubber-band ends.
+
+- [#688](https://github.com/open-slide/open-slide/pull/688) [`140fcf1`](https://github.com/open-slide/open-slide/commit/140fcf1f8bf226dc460ea4b0d087e582e7a66192) Thanks [@SimonLiu423](https://github.com/SimonLiu423)! - Keep inline morph elements' text in place during a morph instead of drifting down and snapping back when it ends.
+
+- [#686](https://github.com/open-slide/open-slide/pull/686) [`efea64e`](https://github.com/open-slide/open-slide/commit/efea64e1743a02c4909e1b67883c024ee56932c2) Thanks [@1weiho](https://github.com/1weiho)! - Redesign the presenter view around a control console with a clickable deck progress bar, an inline jump-to-slide counter, and a full-height notes column.
+
 ## 2.6.0
 
 ### Minor Changes
